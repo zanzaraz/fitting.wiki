@@ -9,6 +9,10 @@ void main()
 title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" 
 />
 
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;\sqrt{x^2+y^2}" 
+title="dist" 
+/>
+
 $$
 x^1+y^2
 $$

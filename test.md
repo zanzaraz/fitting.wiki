@@ -36,3 +36,5 @@ Hallo Welt! [^note1]
 
 Table: Meine erste Tabelle
 
+[^note1]: ohne Quelle
+

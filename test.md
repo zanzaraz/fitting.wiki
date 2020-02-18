@@ -24,3 +24,15 @@ Then typed the following mathjax statement
 $$x_{1,2} = \frac{-b \pm \sqrt{b^2-4ac}}{2b}.$$
 
 It worked for me
+--------------------------
+Hallo Welt! [^note1]
+
+|  Name |  Value |
+| :---: | :----: |
+| Hallo | Welt   |
+| Auf   | Wiedersehen |
+| Guten | Morgen |
+| Gute  | Nacht |
+
+Table: Meine erste Tabelle
+
